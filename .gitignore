@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# HuggingFace & model weights / checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.msgpack
+models/
+huggingface/
+.cache/
+
+# Large FAISS indexes and raw embedding arrays outside backup
+*.index
+*.npy
+
+# Original research archive protection
+# Protect original Colab backup from accidental commits or modifications
+Colab Backup/
+
+# Local configuration & environment secrets
+.env
+.env.*
+*.local
+secrets/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and outputs
+*.log
+logs/
