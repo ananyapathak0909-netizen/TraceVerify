@@ -100,3 +100,17 @@ def get_device() -> str:
 DEFAULT_TOP_K = 5
 DEFAULT_RERANK_TOP_K = 3
 DEFAULT_CANDIDATE_LIMIT = 10
+# ==============================================================================
+# LIVE NEWS CONFIGURATION
+# ==============================================================================
+
+GDELT_API_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+
+NEWS_DEFAULT_QUERY = "latest breaking news"
+NEWS_DEFAULT_LIMIT = 15
+NEWS_MAX_LIMIT = 50
+
+NEWS_LOOKBACK_HOURS = 72
+NEWS_SORT_ORDER = "DateDesc"
+
+LIVE_RETRIEVAL_ENABLED = True

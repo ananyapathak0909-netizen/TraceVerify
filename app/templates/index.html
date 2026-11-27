@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="TraceVerify — Evidence-aware news claim verification research framework.">
+    <title>TraceVerify | Intelligence Centre</title>
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a class="brand" href="/" aria-label="TraceVerify home">
+
+            <!-- Antique gold intelligence seal -->
+            <svg class="brand-seal" viewBox="0 0 120 120" role="img" aria-label="TraceVerify intelligence seal">
+                <defs>
+                    <linearGradient id="sealGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#E0C38E" />
+                        <stop offset="100%" stop-color="#A98A56" />
+                    </linearGradient>
+                </defs>
+
+                <!-- Outer seal -->
+                <circle cx="60" cy="60" r="53" fill="#171613" stroke="url(#sealGold)" stroke-width="3" />
+
+                <circle cx="60" cy="60" r="45" fill="none" stroke="#A98A56" stroke-width="1.4" />
+
+                <!-- Central shield -->
+                <path d="M60 18 L91 31 L87 65 Q81 88 60 100 Q39 88 33 65 L29 31 Z" fill="#211E18"
+                    stroke="url(#sealGold)" stroke-width="3" />
+
+                <!-- Ivory verification mark -->
+                <path d="M42 56 L53 68 L78 43" fill="none" stroke="#EAE5DA" stroke-width="5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+
+                <!-- Side ornaments -->
+                <path d="M19 42 Q10 60 19 78" fill="none" stroke="#C6A66B" stroke-width="1.8" />
+
+                <path d="M101 42 Q110 60 101 78" fill="none" stroke="#C6A66B" stroke-width="1.8" />
+
+                <!-- Decorative details -->
+                <circle cx="60" cy="12" r="3" fill="#E0C38E" />
+                <circle cx="60" cy="108" r="3" fill="#A98A56" />
+            </svg>
+
+            <span class="brand-name">
+                TRACE<span class="brand-accent">VERIFY</span>
+            </span>
+
+            <span class="brand-caption">EVIDENCE-AWARE INTELLIGENCE</span>
+
+        </a>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+
+            <button class="nav-item active" data-screen-target="investigate" type="button">
+                <span class="nav-icon">⌕</span>
+                <span>Investigate</span>
+            </button>
+
+            <button class="nav-item" data-screen-target="evidence" type="button">
+                <span class="nav-icon">◇</span>
+                <span>Evidence</span>
+            </button>
+
+            <button class="nav-item" data-screen-target="analysis" type="button">
+                <span class="nav-icon">▥</span>
+                <span>Analysis</span>
+            </button>
+
+            <button class="nav-item" data-screen-target="stability" type="button">
+                <span class="nav-icon">⌁</span>
+                <span>Stability</span>
+            </button>
+
+            <div class="sidebar-label sidebar-label-secondary">DISCOVER</div>
+
+            <button class="nav-item" data-screen-target="news" type="button">
+                <span class="nav-icon">◷</span>
+                <span>Latest News</span>
+            </button>
+
+            <button class="nav-item" data-screen-target="about" type="button">
+                <span class="nav-icon">ⓘ</span>
+                <span>About TraceVerify</span>
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="research-badge">
+                <span class="research-icon">✳</span>
+                <strong>RESEARCH PROTOTYPE</strong>
+                <p>AI-assisted claim verification for research and educational use.</p>
+            </div>
+
+            <div class="sidebar-status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN APPLICATION -->
+    <div class="app-main">
+
+        <!-- Dynamic header: title and clock are populated by script.js -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <span class="topbar-context">TRACEVERIFY / INTELLIGENCE CENTRE</span>
+            </div>
+
+            <div class="system-status">
+                <i class="status-dot"></i>
+                SYSTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <main class="screen-container">
+
+            <!-- SCREEN 1: INVESTIGATE -->
+            <section class="screen active" id="screen-investigate" data-screen-panel="investigate">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">01 / INVESTIGATION WORKSPACE</div>
+                        <h1>Investigate a claim.</h1>
+                        <p class="screen-subtitle">
+                            Start with a statement. Examine the evidence before reaching a conclusion.
+                        </p>
+                    </div>
+                    <div class="screen-number">01 — 06</div>
+                </div>
+
+                <section class="panel search-panel" id="investigation">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">CLAIM INPUT TERMINAL</div>
+                            <h2>Enter a claim for analysis</h2>
+                        </div>
+                        <span class="panel-tag">INPUT READY</span>
+                    </div>
+
+                    <label for="claimInput">CLAIM STATEMENT</label>
+
+                    <div class="search-row">
+
+                        <textarea id="claimInput" placeholder="Example: The Earth revolves around the Sun." rows="3"
+                            maxlength="2000" aria-label="Enter a claim for verification"></textarea>
+
+                        <button id="analyzeBtn" type="button">
+                            ANALYZE CLAIM ↗
+                        </button>
+
+                    </div>
+
+                    <div class="search-guidance">
+                        <span class="status-dot"></span>
+                        <p>
+                            Combines local evidence retrieval with live news article extraction,
+                            relevance filtering and NLI-based assessment.
+                        </p>
+                    </div>
+
+                    <p class="search-disclaimer">
+                        Research assessment only. A model-generated verdict is not definitive proof of truth.
+                    </p>
+
+                </section>
+
+                <div id="errorBox" class="error-message hidden" role="alert"></div>
+
+                <div class="metrics" aria-label="Investigation metrics">
+
+                    <div class="metric">
+                        <div class="metric-label">RETRIEVED CANDIDATES</div>
+                        <div class="metric-value" id="evidenceMetric">—</div>
+                        <div class="metric-caption">Potentially relevant records</div>
+                    </div>
+
+                    <div class="metric">
+                        <div class="metric-label">UNIQUE SOURCES</div>
+                        <div class="metric-value" id="sourcesMetric">—</div>
+                        <div class="metric-caption">Distinct source URLs</div>
+                    </div>
+
+                    <div class="metric">
+                        <div class="metric-label">CONFLICTING PASSAGES</div>
+                        <div class="metric-value" id="conflictsMetric">—</div>
+                        <div class="metric-caption">Detected contradiction signals</div>
+                    </div>
+
+                </div>
+
+                <div class="workflow-panel panel">
+
+                    <div class="eyebrow">HOW THE FRAMEWORK WORKS</div>
+
+                    <div class="workflow-grid">
+
+                        <div class="workflow-step">
+                            <span>01</span>
+                            <h3>Retrieve</h3>
+                            <p>Find relevant passages from local and live sources.</p>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>02</span>
+                            <h3>Verify</h3>
+                            <p>Use Natural Language Inference to assess evidence.</p>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>03</span>
+                            <h3>Assess</h3>
+                            <p>Aggregate evidence and examine verdict stability.</p>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>04</span>
+                            <h3>Explain</h3>
+                            <p>Present evidence, sources and uncertainty.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="screen-footer-note">
+                    TRACEVERIFY / EVIDENCE BEFORE CONCLUSIONS
+                </div>
+
+            </section>
+
+
+            <!-- SCREEN 2: EVIDENCE -->
+            <section class="screen" id="screen-evidence" data-screen-panel="evidence">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">02 / RETRIEVAL INTELLIGENCE</div>
+                        <h1>Evidence explorer.</h1>
+                        <p class="screen-subtitle">
+                            Inspect retrieved passages and their relationship to the submitted claim.
+                        </p>
+                    </div>
+                    <div class="screen-number">02 — 06</div>
+                </div>
+
+                <section class="panel evidence-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">RETRIEVED MATERIAL</div>
+                            <h2>Evidence intelligence feed</h2>
+                        </div>
+                        <span class="panel-tag" id="evidenceCount">WAITING</span>
+                    </div>
+
+                    <p class="section-description">
+                        Retrieved passages are assessed individually. Inspect original sources before interpreting a
+                        verdict.
+                    </p>
+
+                    <div id="evidenceFeed" aria-live="polite">
+                        <div class="empty-state">
+                            <div class="empty-icon">⌕</div>
+                            NO INVESTIGATION ACTIVE
+                            <p>Submit a claim in Investigate to retrieve evidence.</p>
+                        </div>
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- SCREEN 3: ANALYSIS -->
+            <section class="screen" id="screen-analysis" data-screen-panel="analysis">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">03 / NATURAL LANGUAGE INFERENCE</div>
+                        <h1>Verification analysis.</h1>
+                        <p class="screen-subtitle">
+                            Review the system's assessment of supporting, contradicting and neutral evidence.
+                        </p>
+                    </div>
+                    <div class="screen-number">03 — 06</div>
+                </div>
+
+                <section class="panel verdict-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">NLI ASSESSMENT</div>
+                            <h2>Verdict assessment</h2>
+                        </div>
+                        <span class="panel-tag">NLI ENGINE</span>
+                    </div>
+
+                    <div class="verdict">
+
+                        <div class="verdict-label">FINAL CLASSIFICATION</div>
+
+                        <div class="verdict-value" id="verdictValue">
+                            AWAITING ANALYSIS
+                        </div>
+
+                        <p class="explanation" id="verdictExplanation">
+                            Submit a claim to begin retrieval and verification.
+                        </p>
+
+                    </div>
+
+                    <div class="analysis-section">
+
+                        <div class="eyebrow">VERIFICATION BREAKDOWN</div>
+
+                        <div class="analysis-row">
+                            <span>Supporting passages</span>
+                            <span id="supportCount">—</span>
+                        </div>
+
+                        <div class="analysis-row">
+                            <span>Contradicting passages</span>
+                            <span id="contradictCount">—</span>
+                        </div>
+
+                        <div class="analysis-row">
+                            <span>Neutral passages</span>
+                            <span id="neutralCount">—</span>
+                        </div>
+
+                        <div class="analysis-row">
+                            <span>Reranking status</span>
+                            <span id="rerankingStatus">—</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <div class="analysis-disclaimer panel">
+                    <div class="eyebrow">INTERPRETATION NOTE</div>
+                    <p>
+                        NLI scores represent model predictions about textual relationships.
+                        They are not calibrated probabilities that a claim is true.
+                        A model-generated verdict should be interpreted alongside its source evidence.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- SCREEN 4: STABILITY -->
+            <section class="screen" id="screen-stability" data-screen-panel="stability">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">04 / ROBUSTNESS AND METADATA</div>
+                        <h1>Stability & temporal analysis.</h1>
+                        <p class="screen-subtitle">
+                            Examine verdict consistency and the date metadata available in the evidence.
+                        </p>
+                    </div>
+                    <div class="screen-number">04 — 06</div>
+                </div>
+
+                <section class="panel analysis-section">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">CONSISTENCY TEST</div>
+                            <h2>Stability analysis</h2>
+                        </div>
+                        <span class="panel-tag">PREFIX TEST</span>
+                    </div>
+
+                    <p class="section-description">
+                        Examines whether the verdict remains consistent as the number of evidence passages changes.
+                    </p>
+
+                    <div id="stabilityResults" class="empty-state">
+                        Awaiting analysis.
+                    </div>
+
+                    <p class="analysis-note">
+                        Stability indicates consistency across evidence-set sizes, not factual correctness.
+                    </p>
+
+                </section>
+
+                <section class="panel analysis-section">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">DATE METADATA</div>
+                            <h2>Temporal analysis</h2>
+                        </div>
+                        <span class="panel-tag">CLAIM DATES</span>
+                    </div>
+
+                    <p class="section-description">
+                        Examines the available claim-date metadata associated with retrieved records.
+                    </p>
+
+                    <div id="temporalResults" class="empty-state">
+                        Awaiting analysis.
+                    </div>
+
+                    <p class="analysis-note">
+                        This analysis uses claim-date metadata only. It does not establish source publication freshness
+                        or a complete timeline of live articles.
+                    </p>
+
+                </section>
+
+            </section>
+
+
+            <!-- SCREEN 5: NEWS -->
+            <section class="screen" id="screen-news" data-screen-panel="news">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">05 / NEWS MONITOR</div>
+                        <h1>Latest news intelligence.</h1>
+                        <p class="screen-subtitle">
+                            Browse recent articles from the configured RSS news feed.
+                        </p>
+                    </div>
+                    <div class="screen-number">05 — 06</div>
+                </div>
+
+                <section class="panel news-section">
+
+                    <div class="panel-heading">
+                        <div>
+                            <div class="eyebrow">LIVE RSS FEED</div>
+                            <h2>News monitor</h2>
+                        </div>
+
+                        <button id="refreshNewsBtn" type="button">
+                            ↻ REFRESH
+                        </button>
+                    </div>
+
+                    <div class="news-meta">
+                        <span class="panel-tag" id="newsStatus">CONNECTING</span>
+                        <span id="newsSource">SOURCE: RSS</span>
+                        <span id="newsCount">0 ARTICLES</span>
+                    </div>
+
+                    <div id="newsFeed" aria-live="polite">
+                        <div class="empty-state">Loading latest news...</div>
+                    </div>
+
+                    <p class="news-disclaimer">
+                        GENERAL NEWS FEED ≠ VERIFIED EVIDENCE.
+                        Articles shown here have not automatically received a TraceVerify verdict.
+                    </p>
+
+                </section>
+
+            </section>
+
+
+            <!-- SCREEN 6: ABOUT -->
+            <section class="screen" id="screen-about" data-screen-panel="about">
+
+                <div class="screen-heading">
+                    <div>
+                        <div class="eyebrow">06 / FRAMEWORK INFORMATION</div>
+                        <h1>Evidence before conclusions.</h1>
+                        <p class="screen-subtitle">
+                            Understand the purpose, methodology and limitations of TraceVerify.
+                        </p>
+                    </div>
+                    <div class="screen-number">06 — 06</div>
+                </div>
+
+                <section class="panel about-section">
+
+                    <div class="about-intro-block">
+                        <div class="eyebrow">ABOUT TRACEVERIFY</div>
+                        <h2>An evidence-aware claim verification framework.</h2>
+                        <p>
+                            TraceVerify is a research prototype that combines evidence retrieval,
+                            Natural Language Inference and verdict stability analysis to assess
+                            whether retrieved information supports, contradicts or is insufficient
+                            to establish a claim.
+                        </p>
+                    </div>
+
+                    <div class="about-grid">
+
+                        <div>
+                            <h3>01 / EVIDENCE RETRIEVAL</h3>
+                            <p>
+                                Retrieve relevant passages from a local research corpus and claim-specific live news
+                                articles.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>02 / VERIFICATION</h3>
+                            <p>
+                                Use Natural Language Inference to estimate the relationship between a claim and its
+                                evidence.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>03 / STABILITY</h3>
+                            <p>
+                                Examine whether verdicts change when different evidence-set sizes are considered.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>04 / TRANSPARENCY</h3>
+                            <p>
+                                Display evidence categories, source references and limitations rather than hiding
+                                uncertainty.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <section class="panel transparency-section">
+
+                    <div class="eyebrow">SOURCE TRANSPARENCY</div>
+                    <h2>Evidence quality matters.</h2>
+
+                    <p class="section-description">
+                        Multiple retrieved passages do not automatically mean multiple independent confirmations.
+                    </p>
+
+                    <div class="about-grid">
+
+                        <div>
+                            <h3>PRIMARY SOURCES</h3>
+                            <p>
+                                Official announcements, institutional publications and original documents can provide
+                                direct evidence.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>SECONDARY REPORTING</h3>
+                            <p>
+                                News articles provide reporting and context. Their underlying sources and reporting
+                                relationships should also be considered.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>PUBLISHER DIVERSITY</h3>
+                            <p>
+                                Distinct publisher domains are used as a corroboration proxy. Different domains do not
+                                guarantee independent journalism.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>MODEL UNCERTAINTY</h3>
+                            <p>
+                                NLI scores represent model predictions about textual relationships, not probabilities
+                                that claims are true.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <section class="panel about-principles">
+
+                    <div class="eyebrow">WHAT TRACEVERIFY STANDS FOR</div>
+
+                    <div class="principle-list">
+                        <span>Evidence over assumptions</span>
+                        <span>Transparency over blind trust</span>
+                        <span>Uncertainty is a valid outcome</span>
+                        <span>Consistency deserves examination</span>
+                    </div>
+
+                </section>
+
+
+                <section class="panel about-note">
+                    <p>
+                        TraceVerify is an experimental research prototype. Its results depend on retrieval quality,
+                        source coverage, article extraction and model limitations. Its verdicts should not be treated
+                        as definitive proof of truth.
+                    </p>
+                </section>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <span>TRACEVERIFY</span>
+            <span>EVIDENCE-AWARE CLAIM VERIFICATION FRAMEWORK</span>
+            <span>RESEARCH PROTOTYPE · 2026</span>
+        </footer>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

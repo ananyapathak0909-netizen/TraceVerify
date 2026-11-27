@@ -61,3 +61,30 @@ htmlcov/
 # Logs and outputs
 *.log
 logs/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Models and datasets
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+*.index
+
+# Temporary outputs
+*.log
+earth_test.json
+experiment*.json
+verification/*.backup

@@ -37,3 +37,4 @@ uvicorn==0.39.0
 
 # Visualization (for experiments and diagnostics)
 matplotlib==3.9.4
+trafilatura==2.0.0
