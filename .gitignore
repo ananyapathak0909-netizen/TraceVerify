@@ -88,3 +88,4 @@ models/
 earth_test.json
 experiment*.json
 verification/*.backup
+data/fakenewsnet/

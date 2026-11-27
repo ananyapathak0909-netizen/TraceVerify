@@ -47,6 +47,47 @@ The system follows a multi-stage verification pipeline:
 7. **Stability Analysis:** The consistency of the verdict is examined across different evidence-set sizes.
 8. **Dashboard Presentation:** The results are displayed through the interactive interface.
 
+## Datasets
+
+TraceVerify uses processed datasets for experimentation and evaluation of news claim verification methods.
+
+The following cleaned datasets are currently available in the local project data directory:
+
+| Dataset | Records | File |
+|---|---:|---|
+| AVeriTeC | 3,567 | `data/averitec/averitec_claims_clean.csv` |
+| FEVER | 145,449 | `data/fever/fever_claims_clean.csv` |
+| FakeNewsNet | 23,196 | `data/fakenewsnet/fakenewsnet_articles_clean.csv` |
+| **Total** | **172,212** | |
+
+### Dataset Descriptions
+
+**1. AVeriTeC**
+
+A real-world claim verification dataset containing claims, original verification labels, justifications, claim dates, speakers, and evidence-related information.
+
+**2. FEVER**
+
+A fact extraction and verification dataset containing claims, verifiability labels, original verification labels, and evidence references.
+
+**3. FakeNewsNet**
+
+A dataset containing news article metadata, article URLs, titles, tweet identifiers, source dataset information, and labels.
+
+### Dataset Processing
+
+The datasets were processed into cleaned CSV files for use in TraceVerify experiments.
+
+The record counts represent the current local processed files and may differ from the original dataset sizes.
+
+### Dataset Licensing and Attribution
+
+The original dataset licences, terms of use, and attribution requirements apply to all derived datasets.
+
+Users should consult the original dataset publications and repositories before reusing or redistributing the data.
+
+The presence of a processed dataset in the local project does not independently grant permission for public redistribution.
+
 ## Project Structure
 
 ```text
@@ -76,6 +117,15 @@ TraceVerify/
 │   └── verdict_aggregator.py
 │
 ├── tests/
+│
+├── data/
+│   ├── averitec/
+│   │   └── averitec_claims_clean.csv
+│   ├── fever/
+│   │   └── fever_claims_clean.csv
+│   └── fakenewsnet/
+│       └── fakenewsnet_articles_clean.csv
+│
 ├── config.py
 ├── requirements.txt
 └── README.md
